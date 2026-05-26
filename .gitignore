@@ -1,0 +1,20 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints
+
+# Environments
+venv/
+.env
+
+# Data and model files
+*.h5
+*.hdf5
+*.ckpt
+
+# OS files
+.DS_Store
+Thumbs.db
